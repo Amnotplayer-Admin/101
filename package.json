@@ -1,0 +1,29 @@
+{
+  "name": "vulnerability-scanner",
+  "version": "1.0.0",
+  "description": "AI-powered vulnerability scanner for source code",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [
+    "vulnerability",
+    "scanner",
+    "security",
+    "code-analysis",
+    "ai",
+    "nextjs"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "next": "14.2.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.14.0"
+  }
+}

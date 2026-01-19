@@ -1,0 +1,5 @@
+/* Next.js global stylesheet (kept minimal; main theme is in /public/style.css) */
+
+* {
+  box-sizing: border-box;
+}
